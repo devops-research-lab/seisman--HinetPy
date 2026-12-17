@@ -66,6 +66,6 @@ jobs:
         HINET_USERNAME: ${{ secrets.HINET_USERNAME }}
         HINET_PASSWORD: ${{ secrets.HINET_PASSWORD }}
     - name: Upload coverage reports
-      uses: codecov/codecov-action@v4
+      uses: codecov/codecov-action@v7
 'on':
   workflow_dispatch: null
